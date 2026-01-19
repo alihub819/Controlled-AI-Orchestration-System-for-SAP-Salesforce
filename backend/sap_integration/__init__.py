@@ -1,0 +1,1 @@
+"""SAP Read-Only Integration."""
